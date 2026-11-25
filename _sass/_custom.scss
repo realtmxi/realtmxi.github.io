@@ -171,134 +171,6 @@ body {
   }
 }
 
-body :where(.page__content, .archive) .pub-note,
-body :where(.page__content, .archive) .pub-entry,
-body :where(.page__content, .archive) .project-entry {
-  border-color: var(--site-line);
-  border-radius: 0;
-  box-shadow: none;
-}
-
-body :where(.page__content, .archive) .pub-entry:hover,
-body :where(.page__content, .archive) .project-entry:hover {
-  box-shadow: none;
-  transform: none;
-}
-
-body :where(.page__content, .archive) .pub-title,
-body :where(.page__content, .archive) .project-title {
-  color: var(--site-ink);
-}
-
-body :where(.page__content, .archive) .project-btn.primary {
-  background: var(--site-ink);
-  box-shadow: none;
-}
-
-/* Keep the custom content pages on the same visual palette as the homepage. */
-body :where(.page__content, .archive) h2[style*="border-bottom"] {
-  border-bottom-color: var(--site-line) !important;
-  color: var(--site-ink) !important;
-}
-
-body :where(.page__content, .archive) .research-entry,
-body :where(.page__content, .archive) .pub-entry,
-body :where(.page__content, .archive) .project-entry {
-  border-color: var(--site-line);
-  background: transparent;
-  box-shadow: none;
-}
-
-body :where(.page__content, .archive) .research-entry:hover,
-body :where(.page__content, .archive) .pub-entry:hover,
-body :where(.page__content, .archive) .project-entry:hover {
-  box-shadow: none;
-  transform: none;
-}
-
-body :where(.page__content, .archive) .research-title,
-body :where(.page__content, .archive) .pub-section-title,
-body :where(.page__content, .archive) .pub-title,
-body :where(.page__content, .archive) .project-title,
-body :where(.page__content, .archive) .advisor-info strong {
-  color: var(--site-ink);
-}
-
-body :where(.page__content, .archive) .research-role,
-body :where(.page__content, .archive) .research-description,
-body :where(.page__content, .archive) .advisor-info,
-body :where(.page__content, .archive) .pub-authors,
-body :where(.page__content, .archive) .pub-legend p,
-body :where(.page__content, .archive) .project-description {
-  color: #40515f;
-}
-
-body :where(.page__content, .archive) .research-meta,
-body :where(.page__content, .archive) .research-location,
-body :where(.page__content, .archive) .pub-venue,
-body :where(.page__content, .archive) .pub-links,
-body :where(.page__content, .archive) .submission-status {
-  color: var(--site-muted);
-}
-
-body :where(.page__content, .archive) .advisor-info a,
-body :where(.page__content, .archive) .project-name,
-body :where(.page__content, .archive) .project-name a,
-body :where(.page__content, .archive) .pub-note a,
-body :where(.page__content, .archive) .pub-authors .me,
-body :where(.page__content, .archive) .symbol-tooltip,
-body :where(.page__content, .archive) .pub-link,
-body :where(.page__content, .archive) .project-description a {
-  color: var(--site-accent-strong);
-}
-
-body :where(.page__content, .archive) .advisor-info a:hover,
-body :where(.page__content, .archive) .project-name a:hover,
-body :where(.page__content, .archive) .pub-link:hover,
-body :where(.page__content, .archive) .project-description a:hover {
-  color: var(--site-accent);
-}
-
-body :where(.page__content, .archive) .project-name a:hover {
-  border-bottom-color: var(--site-accent);
-}
-
-body :where(.page__content, .archive) .pub-note {
-  border-left-color: var(--site-accent);
-  background: var(--site-accent-soft);
-  color: var(--site-ink);
-}
-
-body :where(.page__content, .archive) .research-logo,
-body :where(.page__content, .archive) .pub-legend {
-  background: var(--site-panel-soft);
-}
-
-body :where(.page__content, .archive) .pub-venue .status.submitted,
-body :where(.page__content, .archive) .project-role {
-  background: var(--site-accent-soft);
-  color: var(--site-accent-strong);
-  box-shadow: none;
-}
-
-body :where(.page__content, .archive) .github-stars:hover,
-body :where(.page__content, .archive) .project-btn:hover {
-  border-color: var(--site-accent);
-  color: var(--site-accent-strong);
-  box-shadow: none;
-}
-
-body :where(.page__content, .archive) .project-btn::after {
-  background: transparent;
-}
-
-body :where(.page__content, .archive) .project-btn.primary,
-body :where(.page__content, .archive) .project-btn.primary:hover {
-  background: var(--site-ink);
-  color: var(--global-bg-color, #fff) !important;
-  box-shadow: none;
-}
-
 body :where(.page__content, .archive) ::selection {
   background: rgba(47, 111, 147, 0.18);
   color: var(--site-ink);
@@ -334,38 +206,8 @@ body :where(.page__content, .archive) ::selection {
     padding: 0.9rem 0;
   }
 
-  body :where(.page__content, .archive) .project-entry {
+  .archive.projects-page .project-entry {
     gap: 1.1em;
-  }
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --site-accent-soft: #193849;
-    --site-ink: #f7fafc;
-    --site-muted: #c9d4dd;
-    --site-line: #31424d;
-    --site-panel: #17212b;
-    --site-panel-soft: #111a22;
-    --site-shadow: 0 14px 34px rgba(0, 0, 0, 0.3);
-  }
-
-  .masthead {
-    background: rgba(17, 24, 32, 0.9);
-  }
-
-  body :where(.page__content, .archive) .research-role,
-  body :where(.page__content, .archive) .research-description,
-  body :where(.page__content, .archive) .advisor-info,
-  body :where(.page__content, .archive) .pub-authors,
-  body :where(.page__content, .archive) .pub-legend p,
-  body :where(.page__content, .archive) .project-description {
-    color: var(--site-muted);
-  }
-
-  body :where(.page__content, .archive) .research-logo,
-  body :where(.page__content, .archive) .pub-legend {
-    background: var(--site-panel-soft);
   }
 }
 
@@ -720,6 +562,7 @@ body :where(.page__content, .archive) ::selection {
     --site-line: #263743;
     --site-panel: #101f2c;
     --site-panel-soft: #0c1924;
+    --site-shadow: 0 14px 34px rgba(0, 0, 0, 0.3);
   }
 
   body {
@@ -910,6 +753,12 @@ body :where(.page__content, .archive) ::selection {
 }
 
 /* Experience timeline */
+.archive.experience-page {
+  * {
+    -webkit-tap-highlight-color: transparent;
+  }
+}
+
 .archive.experience-page .research-container {
   position: relative;
   max-width: none;
@@ -917,6 +766,7 @@ body :where(.page__content, .archive) ::selection {
 }
 
 .archive.experience-page .research-entry {
+  position: relative;
   display: grid;
   grid-template-columns: 4.5rem minmax(0, 1fr);
   gap: 1.35rem;
@@ -940,18 +790,40 @@ body :where(.page__content, .archive) ::selection {
 }
 
 .archive.experience-page .research-logo {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
   width: 4.5rem;
   height: 4.5rem;
+  overflow: hidden;
   border: 1px solid var(--site-line);
   border-radius: 0.5rem;
   background: var(--site-panel-soft);
+
+  img {
+    width: 100%;
+    height: 100%;
+    padding: 8px;
+    object-fit: contain;
+  }
+}
+
+.archive.experience-page .research-body {
+  min-width: 0;
+}
+
+.archive.experience-page .research-header {
+  margin-bottom: 0.8em;
 }
 
 .archive.experience-page .research-title {
   margin-bottom: 0.3rem;
   color: var(--site-ink);
   font-size: 1.05rem;
+  font-weight: 700;
   letter-spacing: -0.02em;
+  line-height: 1.4;
 }
 
 .archive.experience-page .research-role {
@@ -1001,6 +873,8 @@ body :where(.page__content, .archive) ::selection {
 }
 
 .archive.experience-page .research-meta {
+  display: flex;
+  align-items: center;
   gap: 0.42rem;
   margin-bottom: 0.2rem;
   color: var(--site-muted);
@@ -1015,6 +889,12 @@ body :where(.page__content, .archive) ::selection {
 .archive.experience-page .research-location {
   color: var(--site-muted);
   font-size: 0.7rem;
+  font-style: italic;
+}
+
+.archive.experience-page .research-content {
+  font-size: 0.95em;
+  line-height: 1.6;
 }
 
 .archive.experience-page .research-description {
@@ -1024,12 +904,53 @@ body :where(.page__content, .archive) ::selection {
   line-height: 1.7;
 }
 
+.archive.experience-page .project-name {
+  color: var(--site-accent-strong);
+  font-weight: 600;
+
+  a {
+    border-bottom: 1px solid transparent;
+    color: inherit;
+    text-decoration: none;
+    transition: color 0.2s ease, border-bottom-color 0.2s ease;
+
+    &:hover {
+      border-bottom-color: var(--site-accent);
+      color: var(--site-accent);
+      text-decoration: none;
+    }
+  }
+}
+
 .archive.experience-page .advisor-info {
   margin-top: 0.9rem;
   padding-top: 0.8rem;
   border-top: 1px solid var(--site-line);
   color: var(--site-muted);
   font-size: 0.78rem;
+  line-height: 1.5;
+
+  strong {
+    color: var(--site-ink);
+    line-height: inherit;
+    vertical-align: baseline;
+  }
+
+  a {
+    position: relative;
+    display: inline;
+    color: var(--site-accent-strong);
+    font-weight: 500;
+    line-height: inherit;
+    text-decoration: none;
+    vertical-align: baseline;
+    transition: color 0.2s ease;
+
+    &:hover {
+      color: var(--site-accent);
+      text-decoration: underline;
+    }
+  }
 }
 
 /* Publication index */
@@ -1076,6 +997,10 @@ body :where(.page__content, .archive) ::selection {
   text-decoration: underline;
   text-decoration-thickness: 1px;
   text-underline-offset: 0.25em;
+
+  &:hover {
+    color: var(--site-accent);
+  }
 }
 
 .archive.publications-page .pub-container {
@@ -1087,6 +1012,7 @@ body :where(.page__content, .archive) ::selection {
   margin: 2.8rem 0 1rem;
   color: var(--site-ink);
   font-size: 1.2rem;
+  font-weight: 700;
   letter-spacing: -0.025em;
 
   &:first-child {
@@ -1123,7 +1049,9 @@ body :where(.page__content, .archive) ::selection {
   margin-bottom: 0.55rem;
   color: var(--site-ink);
   font-size: 1.02rem;
+  font-weight: 700;
   letter-spacing: -0.015em;
+  line-height: 1.4;
 }
 
 .archive.publications-page .pub-authors {
@@ -1131,6 +1059,75 @@ body :where(.page__content, .archive) ::selection {
   color: var(--site-muted);
   font-size: 0.76rem;
   line-height: 1.6;
+
+  .me {
+    color: var(--site-accent-strong);
+    font-weight: 700;
+  }
+}
+
+.symbol-tooltip {
+  position: relative;
+  display: inline-block;
+  margin-left: 2px;
+  padding: 0 2px;
+  border-radius: 3px;
+  color: var(--site-accent-strong);
+  font-weight: 600;
+  cursor: help;
+
+  &:focus-visible {
+    outline: 1.5px solid currentColor;
+    outline-offset: 1px;
+  }
+
+  &::after {
+    position: absolute;
+    bottom: 100%;
+    left: 50%;
+    z-index: 10;
+    width: max-content;
+    max-width: min(18rem, calc(100vw - 2rem));
+    margin-bottom: 8px;
+    padding: 6px 12px;
+    border-radius: 6px;
+    background: #1a202c;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+    color: #ffffff;
+    font-size: 0.85em;
+    line-height: 1.4;
+    text-align: center;
+    white-space: normal;
+    opacity: 0;
+    pointer-events: none;
+    transform: translateX(calc(-50% + var(--tooltip-shift, 0px)));
+    transition: opacity 0.2s ease;
+    content: attr(data-tooltip);
+  }
+
+  &::before {
+    position: absolute;
+    bottom: 100%;
+    left: 50%;
+    z-index: 10;
+    margin-bottom: 2px;
+    border: 6px solid transparent;
+    border-top-color: #1a202c;
+    opacity: 0;
+    pointer-events: none;
+    transform: translateX(-50%);
+    transition: opacity 0.2s ease;
+    content: "";
+  }
+
+  &:hover::after,
+  &:hover::before,
+  &:focus-visible::after,
+  &:focus-visible::before,
+  &.is-open::after,
+  &.is-open::before {
+    opacity: 1;
+  }
 }
 
 .archive.publications-page .pub-venue {
@@ -1141,12 +1138,29 @@ body :where(.page__content, .archive) ::selection {
   font-size: 0.72rem;
   font-style: normal;
   font-weight: 600;
+
+  .status {
+    display: inline-block;
+    margin-left: 0.5em;
+    padding: 3px 10px;
+    border-radius: 4px;
+    background: #fef3c7;
+    color: #92400e;
+    font-size: 0.85em;
+    font-weight: 600;
+
+    &.submitted {
+      background: var(--site-accent-soft);
+      color: var(--site-accent-strong);
+    }
+  }
 }
 
 .archive.publications-page .pub-links {
   display: inline-flex;
   flex-wrap: wrap;
   gap: 0.9rem;
+  color: var(--site-muted);
 }
 
 .archive.publications-page .pub-links .sep {
@@ -1161,6 +1175,7 @@ body :where(.page__content, .archive) ::selection {
   text-decoration: underline;
   text-decoration-thickness: 1px;
   text-underline-offset: 0.25em;
+  transition: color 0.2s ease;
 
   &::before,
   &::after {
@@ -1179,6 +1194,7 @@ body :where(.page__content, .archive) ::selection {
   padding: 0;
   border: 0;
   background: transparent;
+  text-align: left;
 
   p {
     margin: 0;
@@ -1223,8 +1239,14 @@ body :where(.page__content, .archive) ::selection {
 }
 
 .archive.projects-page .project-image {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
   width: 7.5rem;
   height: 7.5rem;
+  padding: 0;
+  overflow: hidden;
   border: 1px solid var(--site-line);
   border-radius: 0.5rem;
   /* Solid white so logos with baked-in white backgrounds blend seamlessly */
@@ -1232,8 +1254,16 @@ body :where(.page__content, .archive) ::selection {
   box-shadow: none;
 
   img {
+    width: 100%;
+    height: 100%;
     padding: 1rem;
+    object-fit: contain;
+    object-position: center;
   }
+}
+
+.archive.projects-page .project-content {
+  min-width: 0;
 }
 
 .archive.projects-page .project-header {
@@ -1250,6 +1280,16 @@ body :where(.page__content, .archive) ::selection {
   margin: 0;
   color: var(--site-ink);
   font-size: 1.1rem;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  line-height: 1.3;
+}
+
+.archive.projects-page .project-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.7em;
 }
 
 .archive.projects-page .project-role,
@@ -1265,12 +1305,21 @@ body :where(.page__content, .archive) ::selection {
   font-weight: 500;
 }
 
-/* Same currentColor-in-data-URI problem as .project-btn: the octocat is a
-   `content` image with a black fill, so repaint it through a mask. */
+.archive.projects-page .github-stars {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  line-height: 1.2;
+  transition: color 0.2s ease;
+}
+
 .archive.projects-page .github-stars::before {
   display: inline-block;
+  width: 14px;
+  height: 14px;
   content: "";
   background: currentColor;
+  transform: translateY(1px);
   -webkit-mask: url('data:image/svg+xml,%3Csvg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16"%3E%3Cpath d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.03 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.28.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38C13.71 14.53 16 11.54 16 8c0-4.42-3.58-8-8-8Z"/%3E%3C/svg%3E') center / contain no-repeat;
   mask: url('data:image/svg+xml,%3Csvg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16"%3E%3Cpath d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.03 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.28.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38C13.71 14.53 16 11.54 16 8c0-4.42-3.58-8-8-8Z"/%3E%3C/svg%3E') center / contain no-repeat;
 }
@@ -1279,10 +1328,31 @@ body :where(.page__content, .archive) ::selection {
   margin-bottom: 1.1rem;
   color: var(--site-muted);
   font-size: 0.82rem;
+  letter-spacing: 0.01em;
   line-height: 1.7;
+
+  a {
+    color: var(--site-accent-strong);
+    font-weight: 500;
+    text-decoration: none;
+
+    &:hover {
+      color: var(--site-accent);
+      text-decoration: underline;
+    }
+  }
+}
+
+.archive.projects-page .project-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75em;
 }
 
 .archive.projects-page .project-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
   padding: 0.42rem 0.7rem;
   border: 1px solid var(--site-line);
   border-radius: 0.4rem;
@@ -1290,14 +1360,32 @@ body :where(.page__content, .archive) ::selection {
   box-shadow: none;
   color: var(--site-ink);
   font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+  text-decoration: none;
+  transition: border-color 0.2s ease, color 0.2s ease, background 0.2s ease;
 
-  /* The page's inline ::before uses an SVG data-URI background, which cannot
-     inherit currentColor — repaint it via mask so it follows the text color. */
+  &:hover {
+    border-color: var(--site-accent);
+    color: var(--site-accent-strong);
+    text-decoration: none;
+  }
+
   &::before {
+    display: inline-block;
+    width: 15px;
+    height: 15px;
+    opacity: 0.75;
     background: currentColor;
-    background-image: none;
+    content: "";
+    transition: opacity 0.2s ease, transform 0.2s ease;
     -webkit-mask: url('data:image/svg+xml,%3Csvg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16"%3E%3Cpath d="M8.636 3.5a.5.5 0 0 0-.5-.5H1.5A1.5 1.5 0 0 0 0 4.5v10A1.5 1.5 0 0 0 1.5 16h10a1.5 1.5 0 0 0 1.5-1.5V7.864a.5.5 0 0 0-1 0V14.5a.5.5 0 0 1-.5.5h-10a.5.5 0 0 1-.5-.5v-10a.5.5 0 0 1 .5-.5h6.636a.5.5 0 0 0 .5-.5z"%3E%3C/path%3E%3Cpath d="M16 .5a.5.5 0 0 0-.5-.5h-5a.5.5 0 0 0 0 1h3.793L6.146 9.146a.5.5 0 1 0 .708.708L15 1.707V5.5a.5.5 0 0 0 1 0v-5z"%3E%3C/path%3E%3C/svg%3E') center / contain no-repeat;
     mask: url('data:image/svg+xml,%3Csvg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16"%3E%3Cpath d="M8.636 3.5a.5.5 0 0 0-.5-.5H1.5A1.5 1.5 0 0 0 0 4.5v10A1.5 1.5 0 0 0 1.5 16h10a1.5 1.5 0 0 0 1.5-1.5V7.864a.5.5 0 0 0-1 0V14.5a.5.5 0 0 1-.5.5h-10a.5.5 0 0 1-.5-.5v-10a.5.5 0 0 1 .5-.5h6.636a.5.5 0 0 0 .5-.5z"%3E%3C/path%3E%3Cpath d="M16 .5a.5.5 0 0 0-.5-.5h-5a.5.5 0 0 0 0 1h3.793L6.146 9.146a.5.5 0 1 0 .708.708L15 1.707V5.5a.5.5 0 0 0 1 0v-5z"%3E%3C/path%3E%3C/svg%3E') center / contain no-repeat;
+  }
+
+  &:hover::before {
+    opacity: 1;
+    transform: translateX(2px) translateY(-2px);
   }
 }
 
@@ -1595,6 +1683,17 @@ body :where(.page__content, .archive) ::selection {
   .archive.experience-page .research-logo {
     border-color: rgba(255, 255, 255, 0.08);
     background: #e8eef4;
+  }
+
+  .symbol-tooltip {
+    &::after {
+      background: #f7fafc;
+      color: #1a202c;
+    }
+
+    &::before {
+      border-top-color: #f7fafc;
+    }
   }
 
   /* Project logo tiles are solid white in both themes (see .project-image),
