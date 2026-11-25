@@ -1,6 +1,7 @@
 ---
 layout: archive
 title: "Experience"
+seo_description: "Industry and research experience of Muxin (Murphy) Tian across Tencent, Harvard MadSys Lab, Microsoft Research Asia, UIUC, Google Summer of Code, and University of Toronto."
 permalink: /research/
 author_profile: true
 page_class: "site-page experience-page"
@@ -256,37 +257,6 @@ hero_code: "EXP"
   * { -webkit-tap-highlight-color: transparent; }
 </style>
 
-<script>
-  (function() {
-    function clearSelection() {
-      var sel = window.getSelection ? window.getSelection() : null;
-      if (sel && !sel.isCollapsed) {
-        sel.removeAllRanges();
-      }
-      if (document.activeElement && typeof document.activeElement.blur === 'function') {
-        document.activeElement.blur();
-      }
-    }
-
-    // Right-click opens context menu: clear selection immediately
-    document.addEventListener('contextmenu', function() {
-      clearSelection();
-    }, true);
-
-    // Mouse right button release: also clear (covers some browsers)
-    document.addEventListener('mouseup', function(e) {
-      if (e.button === 2) {
-        clearSelection();
-      }
-    }, true);
-
-    // Touch long-press on mobile can leave selection; clear on touchstart
-    document.addEventListener('touchstart', function() {
-      clearSelection();
-    }, { passive: true });
-  })();
-</script>
-
 <header class="inner-section-heading">
   <div>
     <p>01 / Industry</p>
@@ -367,7 +337,7 @@ hero_code: "EXP"
     <div class="research-header">
       <div class="research-title">Microsoft</div>
       <div class="research-role">Software Engineer Intern</div>
-      <div class="research-meta">Oct 2024 – Dec 2025</div>
+      <div class="research-meta">Oct 2024 – Dec 2024</div>
       <div class="research-location">Suzhou, China</div>
     </div>
     <div class="research-content">
@@ -507,7 +477,7 @@ hero_code: "EXP"
         Led the creation of <span class="project-name"><a href="https://oasissimpdataset.github.io/" target="_blank" rel="noopener noreferrer">OasisSimp</a></span>, a multilingual text simplification dataset for English, Sinhala, Tamil, and Thai. Implemented and fine-tuned mT5 using the MUSS framework for unsupervised text simplification.
       </div>
       <div class="advisor-info">
-        <strong>Supervisors:</strong> Prof. <a href="https://shekharravi.github.io/">Ravi Shekhar</a> and Prof. <a href="https://www.cs.toronto.edu/~ealee/">Annie En-Shiun Lee</a> <a href="https://www.cs.toronto.edu/~ealee/"></a>
+        <strong>Supervisors:</strong> Prof. <a href="https://shekharravi.github.io/">Ravi Shekhar</a> and Prof. <a href="https://www.cs.toronto.edu/~ealee/">Annie En-Shiun Lee</a>
       </div>
     </div>
   </div>

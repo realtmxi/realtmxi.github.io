@@ -1,6 +1,7 @@
 ---
 layout: archive
 title: "Selected Publications"
+seo_description: "Selected publications and preprints by Muxin (Murphy) Tian in LLM serving systems, multi-provider routing, and agentic reinforcement learning."
 permalink: /publications/
 author_profile: true
 page_class: "site-page publications-page"
@@ -81,6 +82,13 @@ hero_code: "PUB"
     color: #4a90e2;
     font-weight: 600;
     margin-left: 2px;
+    padding: 0 2px;
+    border-radius: 3px;
+  }
+
+  .symbol-tooltip:focus-visible {
+    outline: 1.5px solid currentColor;
+    outline-offset: 1px;
   }
   
   .symbol-tooltip::after {
@@ -88,12 +96,16 @@ hero_code: "PUB"
     position: absolute;
     bottom: 100%;
     left: 50%;
-    transform: translateX(-50%);
+    transform: translateX(calc(-50% + var(--tooltip-shift, 0px)));
+    width: max-content;
+    max-width: min(18rem, calc(100vw - 2rem));
     padding: 6px 12px;
     background: #1a202c;
     color: white;
     font-size: 0.85em;
-    white-space: nowrap;
+    line-height: 1.4;
+    text-align: center;
+    white-space: normal;
     border-radius: 6px;
     opacity: 0;
     pointer-events: none;
@@ -119,7 +131,11 @@ hero_code: "PUB"
   }
   
   .symbol-tooltip:hover::after,
-  .symbol-tooltip:hover::before {
+  .symbol-tooltip:hover::before,
+  .symbol-tooltip:focus-visible::after,
+  .symbol-tooltip:focus-visible::before,
+  .symbol-tooltip.is-open::after,
+  .symbol-tooltip.is-open::before {
     opacity: 1;
   }
   

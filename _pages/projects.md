@@ -1,5 +1,6 @@
 ---
 title: "Projects"
+seo_description: "Selected open-source systems and research projects by Muxin (Murphy) Tian, including HybridInference, FreeInference, OpenManus-RL, and ChromiumOS farfetchd."
 layout: archive
 permalink: /projects/
 author_profile: true

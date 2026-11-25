@@ -98,5 +98,93 @@
 
     syncAuthorState();
     syncNavState();
+
+    var tooltips = Array.prototype.slice.call(document.querySelectorAll(".symbol-tooltip"));
+
+    function closeTooltips(except) {
+      tooltips.forEach(function (tip) {
+        if (tip !== except) {
+          tip.classList.remove("is-open");
+        }
+      });
+    }
+
+    function positionTooltip(tip) {
+      tip.style.setProperty("--tooltip-shift", "0px");
+      var rect = tip.getBoundingClientRect();
+      var tipWidth = parseFloat(window.getComputedStyle(tip, "::after").width) || 0;
+      if (!tipWidth) {
+        return;
+      }
+
+      var pad = 12;
+      var vw = document.documentElement.clientWidth || window.innerWidth;
+      var centerX = rect.left + rect.width / 2;
+      var leftEdge = centerX - tipWidth / 2;
+      var rightEdge = centerX + tipWidth / 2;
+      var shift = 0;
+
+      if (leftEdge < pad) {
+        shift = pad - leftEdge;
+      } else if (rightEdge > vw - pad) {
+        shift = (vw - pad) - rightEdge;
+      }
+
+      tip.style.setProperty("--tooltip-shift", Math.round(shift) + "px");
+    }
+
+    tooltips.forEach(function (tip) {
+      var text = tip.getAttribute("data-tooltip");
+      if (text) {
+        if (!tip.hasAttribute("tabindex")) {
+          tip.setAttribute("tabindex", "0");
+        }
+        if (!tip.hasAttribute("aria-label")) {
+          tip.setAttribute("aria-label", text);
+        }
+      }
+
+      tip.addEventListener("mouseenter", function () {
+        positionTooltip(tip);
+      });
+
+      tip.addEventListener("focus", function () {
+        positionTooltip(tip);
+      });
+
+      tip.addEventListener("click", function (event) {
+        event.stopPropagation();
+        var willOpen = !tip.classList.contains("is-open");
+        closeTooltips(tip);
+        if (willOpen) {
+          positionTooltip(tip);
+          tip.classList.add("is-open");
+        } else {
+          tip.classList.remove("is-open");
+        }
+      });
+    });
+
+    if (tooltips.length) {
+      document.addEventListener("click", function (event) {
+        if (!event.target.closest || !event.target.closest(".symbol-tooltip")) {
+          closeTooltips(null);
+        }
+      });
+
+      document.addEventListener("keydown", function (event) {
+        if (event.key === "Escape") {
+          closeTooltips(null);
+        }
+      });
+
+      window.addEventListener("resize", function () {
+        tooltips.forEach(function (tip) {
+          if (tip.classList.contains("is-open") || document.activeElement === tip) {
+            positionTooltip(tip);
+          }
+        });
+      });
+    }
   });
 }());

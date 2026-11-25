@@ -2,6 +2,7 @@
 layout: archive
 permalink: /mentorship/
 title: "Mentorship"
+seo_description: "Mentorship and weekly student office hours with Muxin (Murphy) Tian."
 author_profile: true
 page_class: "site-page mentorship-page"
 ---

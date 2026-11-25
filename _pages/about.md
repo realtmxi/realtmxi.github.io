@@ -1,6 +1,7 @@
 ---
 permalink: /
 title: "Muxin (Murphy) Tian"
+seo_description: "Muxin (Murphy) Tian is an MLSys researcher and Senior Research Scientist at Tencent focusing on efficient LLM serving systems, post-training, and agentic systems."
 author_profile: true
 hide_title: true
 page_class: home-page
