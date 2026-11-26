@@ -18,7 +18,7 @@ redirect_from:
 <section class="home-intro">
   <div class="home-section-label">About</div>
   <div class="home-intro__body">
-    <p>Murphy is a MLSys researcher. He received his bachelor degree from University of Toronto, Computer Science Department. He is fortunate to work with Prof. <a href="https://junchengyang.com/">JunCheng Yang</a> at Harvard University MadSys Lab on LLM serving systems. Previously, he worked with Prof. <a href="https://cs.stanford.edu/people/jiaxuan/">Jiaxuan You</a> at UIUC U Lab on agentic reinforcement learning. He is now a senior research scientist in Tencent. He also spent a wonderful year as a research intern in Microsoft Research Asia.</p>
+    <p>Murphy is an MLSys researcher. He received his bachelor's degree in Computer Science from the University of Toronto. He is fortunate to work closely with Prof. <a href="https://junchengyang.com/">Juncheng Yang</a> at Harvard University MadSys Lab on LLM serving systems. He is now a Senior Research Scientist at Tencent. He also spent a wonderful year as a research intern at Microsoft Research Asia.</p>
     <p>Feel free to reach out to explore potential research opportunities.</p>
   </div>
 </section>
