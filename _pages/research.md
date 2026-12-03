@@ -147,7 +147,7 @@ hero_code: "EXP"
       <div class="research-title">Harvard MadSys Lab, Harvard University</div>
       <div class="research-role">Research Intern</div>
       <div class="research-meta">Jun 2025 – Present</div>
-      <div class="research-location">Remote</div>
+      <div class="research-location">Cambridge, MA</div>
     </div>
     <div class="research-content">
       <div class="research-description">
