@@ -12,13 +12,13 @@ redirect_from:
 
 <section class="home-hero" aria-labelledby="home-hero-title">
   <p class="home-hero__eyebrow">MLSys researcher</p>
-  <h1 id="home-hero-title">Muxin <span class="home-hero__nick">(Murphy)</span> Tian</h1>
+  <h1 id="home-hero-title" translate="no">Muxin <span class="home-hero__nick">(Murphy)</span> Tian</h1>
 </section>
 
 <section class="home-intro">
   <div class="home-section-label">About</div>
   <div class="home-intro__body">
-    <p>Murphy is an MLSys researcher. He received his bachelor's degree in Computer Science from the University of Toronto. He is fortunate to work with his kind advisor, Prof. <a href="https://junchengyang.com/">Juncheng Yang</a>, at Harvard University MadSys Lab on LLM serving systems. He is now a Senior Research Scientist at Tencent. Previously, he spent a wonderful year as a research intern at Microsoft Research Asia. He also collaborates closely with Prof. <a href="https://hsword.github.io/">Xupeng Miao</a> and Prof. <a href="https://laochanlam.com/">ChonLam Lao</a>.</p>
+    <p><span translate="no">Murphy</span> is an MLSys researcher. He received his bachelor's degree in Computer Science from the University of Toronto. He is fortunate to work with his kind advisor, Prof. <a href="https://junchengyang.com/" translate="no">Juncheng&nbsp;Yang</a>, at Harvard University MadSys Lab on LLM serving systems. He is now a Senior Research Scientist at Tencent. Previously, he spent a wonderful year as a research intern at Microsoft Research Asia. He also collaborates closely with Prof. <a href="https://hsword.github.io/" translate="no">Xupeng&nbsp;Miao</a> and Prof. <a href="https://laochanlam.com/" translate="no">ChonLam&nbsp;Lao</a>.</p>
     <p>Feel free to reach out to explore potential research opportunities.</p>
   </div>
 </section>

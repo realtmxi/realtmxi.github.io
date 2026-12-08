@@ -7,7 +7,7 @@
         <button type="button" aria-label="Open navigation menu" aria-expanded="false"><div class="navicon"></div></button>
         <ul class="visible-links">
           <li class="masthead__menu-item masthead__menu-item--lg">
-            <a class="site-brand" href="{{ '/' | relative_url }}"{% if page.url == '/' %} aria-current="page"{% endif %}>
+            <a class="site-brand" href="{{ '/' | relative_url }}" translate="no"{% if page.url == '/' %} aria-current="page"{% endif %}>
               <span class="site-brand__mark" aria-hidden="true">MT</span>
               <span>{{ site.title }}</span>
             </a>
