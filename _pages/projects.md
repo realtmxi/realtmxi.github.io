@@ -77,6 +77,17 @@ github_stars: true
             <a href="https://harvardmadsys.github.io/RouteWise/" target="_blank" rel="noopener noreferrer" aria-label="RouteWise documentation">Docs <span aria-hidden="true">↗</span></a>
           </div>
         </div>
+        <div class="project-tile">
+          <div class="project-tile__header">
+            <h5 class="project-tile__title">Nimbus</h5>
+            {% include github-stars.html repo="HarvardMadSys/Nimbus" %}
+          </div>
+          <p>Serving LLMs on Local GPUs with SLO-Aware Remote Offloading</p>
+          <div class="project-tile__links">
+            <a href="https://github.com/HarvardMadSys/Nimbus" target="_blank" rel="noopener noreferrer" aria-label="Nimbus on GitHub">GitHub <span aria-hidden="true">↗</span></a>
+            <a href="https://harvardmadsys.github.io/Nimbus/" target="_blank" rel="noopener noreferrer" aria-label="Nimbus documentation">Docs <span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
       </div>
     </section>
     <section class="project-layer" aria-labelledby="hybrid-layer-data">
