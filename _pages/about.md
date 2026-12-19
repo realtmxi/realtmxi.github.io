@@ -23,6 +23,12 @@ redirect_from:
   </div>
 </section>
 
+<aside class="home-internships" aria-label="Research internships">
+  <strong>Prospective students</strong>
+  I am actively looking for highly motivated PhD/Master/undergraduate students to join my group at Tencent.
+  I only consider applications for full-time, in-person internships in Beijing lasting at least six months.
+</aside>
+
 <section class="home-section" aria-labelledby="research-focus-title">
   <header class="home-section__heading">
     <div>

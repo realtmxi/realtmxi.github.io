@@ -329,7 +329,7 @@ body :where(.page__content, .archive) ::selection {
   display: grid;
   grid-template-columns: 7.5rem minmax(0, 1fr);
   gap: clamp(1.5rem, 4vw, 4rem);
-  margin-bottom: clamp(2.75rem, 5.5vw, 4.25rem);
+  margin-bottom: clamp(1rem, 2vw, 1.5rem);
 }
 
 .home-section-label {
@@ -363,6 +363,22 @@ body :where(.page__content, .archive) ::selection {
   &:focus-visible {
     color: var(--site-accent-strong);
     text-decoration-color: currentColor;
+  }
+}
+
+.home-internships {
+  margin-bottom: clamp(2rem, 4vw, 3rem);
+  padding: 0.9rem 1.1rem;
+  border: 1px solid var(--site-line);
+  border-left: 3px solid var(--site-accent);
+  background: color-mix(in srgb, var(--site-accent) 5%, transparent);
+  color: var(--site-ink);
+  font-size: 0.94rem;
+  line-height: 1.6;
+
+  strong {
+    display: block;
+    margin-bottom: 0.25rem;
   }
 }
 
