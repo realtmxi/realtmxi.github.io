@@ -151,8 +151,9 @@ hero_code: "EXP"
     </div>
     <div class="research-content">
       <div class="research-description">
-        End-to-end incubated <span class="project-name"><a href="https://freeinference.org/" target="_blank" rel="noopener noreferrer">FreeInference</a></span>, an OpenAI- and Anthropic-compatible inference service for open-source, research, and education use.
+        <strong>Incubated and launched <span class="project-name"><a href="https://www.hybridinference.org/" target="_blank" rel="noopener noreferrer">HybridInference</a></span></strong>, an open-source LLM gateway that routes requests between local GPUs and cloud APIs.
         Proposed <span class="project-name"><a href="https://github.com/HarvardMadSys/RouteWise" target="_blank" rel="noopener noreferrer">RouteWise</a></span> for latency- and cost-aware multi-provider LLM routing and <span class="project-name"><a href="https://github.com/HarvardMadSys/Nimbus" target="_blank" rel="noopener noreferrer">Nimbus</a></span> for serving LLMs on local GPUs with SLO-aware remote offloading.
+        HybridInference runs production inference services for AI labs, enterprises, and universities.
       </div>
       <div class="advisor-info">
         <strong>Advisor:</strong> Prof. <a href="https://junchengyang.com/">Juncheng Yang</a>
