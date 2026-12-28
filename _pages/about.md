@@ -74,7 +74,7 @@ redirect_from:
     <article class="news-item">
       <time class="news-date" datetime="2026-07">Jul 2026</time>
       <div class="news-text">
-        <p>Joined <strong>Tencent</strong> as a <strong>Senior Research Scientist</strong> through the <strong>Qingyun Talent Program (青云计划)</strong>.</p>
+        <p>Joined <strong>Tencent</strong> as a <strong>Senior Research Scientist</strong>.</p>
       </div>
     </article>
 
