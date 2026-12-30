@@ -48,17 +48,17 @@ github_stars: true
           <p>A Hybrid LLM Inference Gateway for Local GPUs and Cloud APIs</p>
           <div class="project-tile__links">
             <a href="https://github.com/HarvardMadSys/hybridInference" target="_blank" rel="noopener noreferrer" aria-label="hybridInference on GitHub">GitHub <span aria-hidden="true">↗</span></a>
-            <a href="https://doc.hybridinference.org/" target="_blank" rel="noopener noreferrer" aria-label="hybridInference documentation">Docs <span aria-hidden="true">↗</span></a>
+            <a href="https://hybridinference.org/" target="_blank" rel="noopener noreferrer" aria-label="hybridInference homepage">Home <span aria-hidden="true">↗</span></a>
           </div>
         </div>
         <div class="project-tile">
           <div class="project-tile__header">
-            <h5 class="project-tile__title">hybridInference-cloud-agent</h5>
+            <h5 class="project-tile__title">cloud-agent</h5>
             {% include github-stars.html repo="HarvardMadSys/hybridInference-cloud-agent" %}
           </div>
           <p>Cloud Agent Infrastructure in hybridInference</p>
           <div class="project-tile__links">
-            <a href="https://github.com/HarvardMadSys/hybridInference-cloud-agent" target="_blank" rel="noopener noreferrer" aria-label="hybridInference-cloud-agent on GitHub">GitHub <span aria-hidden="true">↗</span></a>
+            <a href="https://github.com/HarvardMadSys/hybridInference-cloud-agent" target="_blank" rel="noopener noreferrer" aria-label="cloud-agent on GitHub">GitHub <span aria-hidden="true">↗</span></a>
           </div>
         </div>
       </div>
